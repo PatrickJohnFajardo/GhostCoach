@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" 
+        content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'" />
+  <title>GhostCoach</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Drag region for moving the window -->
+  <div class="drag-region" id="dragRegion">
+    <div class="header">
+      <div class="header-left">
+        <div class="status-dot" id="statusDot"></div>
+        <span class="app-name">GhostCoach</span>
+        <span class="status-text" id="statusText">Connecting...</span>
+      </div>
+      <div class="header-right">
+        <button class="icon-btn" id="btnPause" title="Pause/Resume (Ctrl+Shift+P)">⏸</button>
+        <button class="icon-btn" id="btnClear" title="Clear Context (Ctrl+Shift+C)">🗑</button>
+        <button class="icon-btn" id="btnMinimize" title="Hide (Ctrl+Shift+G)">—</button>
+        <button class="icon-btn danger" id="btnClose" title="Quit">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content" id="mainContent"
+       onmouseenter="window.ghostCoach.setIgnoreMouseEvents(false)"
+       onmouseleave="window.ghostCoach.setIgnoreMouseEvents(true)">
+
+    <!-- Transcript Pane -->
+    <section class="pane" id="transcriptPane">
+      <div class="pane-header">
+        <span class="pane-icon">🎙</span>
+        <span class="pane-title">Live Transcript</span>
+        <span class="recording-badge">● LIVE</span>
+      </div>
+      <div class="pane-body" id="transcriptBody">
+        <div class="placeholder-text">Waiting for audio...</div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider">
+      <div class="divider-line"></div>
+      <div class="divider-label">AI COACH</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <!-- AI Suggestions Pane -->
+    <section class="pane ai-pane" id="aiPane">
+      <div class="pane-header">
+        <span class="pane-icon">✦</span>
+        <span class="pane-title">Suggestions</span>
+        <div class="thinking-indicator" id="thinkingIndicator">
+          <span class="dot-pulse"></span>
+          <span class="dot-pulse"></span>
+          <span class="dot-pulse"></span>
+        </div>
+      </div>
+      <div class="pane-body" id="aiBody">
+        <div class="placeholder-text">AI suggestions will appear here...</div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

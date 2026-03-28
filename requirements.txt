@@ -1,0 +1,25 @@
+# ─── Audio Capture ────────────────────────────────────────────────────────────
+soundcard>=0.4.2           # Loopback capture (mic + system audio, no virtual cable)
+pyaudio>=0.2.14            # Fallback/supplemental mic capture
+numpy>=1.24.0              # Audio buffer manipulation
+
+# ─── Speech-to-Text ───────────────────────────────────────────────────────────
+faster-whisper>=1.0.0      # Local offline STT (whisper models via CTranslate2)
+deepgram-sdk==3.4.0        # Deepgram cloud streaming STT (v3 streaming API)
+
+# ─── LLM & AI ─────────────────────────────────────────────────────────────────
+litellm>=1.30.0            # Universal LLM client (GPT-4o, Claude, Gemini, etc.)
+google-generativeai>=0.5.0 # Required by LiteLLM for Google Gemini models
+openai>=1.20.0             # OpenAI SDK (GPT-4o) - also used internally by litellm
+anthropic>=0.20.0          # Anthropic SDK (Claude 3.5 Sonnet)
+tiktoken>=0.6.0            # Token counting for context window management
+
+# ─── Backend Server ───────────────────────────────────────────────────────────
+fastapi>=0.110.0           # REST API for config/control
+websockets>=12.0           # WebSocket server for Electron IPC
+uvicorn[standard]>=0.28.0  # ASGI server
+python-dotenv>=1.0.0       # Load .env config
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+pydantic>=2.5.0            # Settings validation
+loguru>=0.7.0              # Structured logging

@@ -1,0 +1,29 @@
+Senior Full-Stack Software Engineer — AI Product Team
+
+Company: TechCorp Inc.
+Location: Remote / San Francisco, CA
+
+About the Role:
+We are looking for a Senior Full-Stack Engineer to join our AI Product team. You will design, build, and scale features for our flagship SaaS platform used by 2M+ users. You will work closely with Product, Design, and ML teams to ship high-quality products fast.
+
+Responsibilities:
+- Architect and implement new product features end-to-end (React frontend, Node.js/Python backend)
+- Lead technical design discussions and code reviews
+- Optimize system performance and reliability at scale
+- Collaborate with ML engineers to productionize AI models
+- Mentor junior engineers and contribute to engineering culture
+
+Required Qualifications:
+- 5+ years of full-stack development experience
+- Proficient in Python, TypeScript/JavaScript, React
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Strong understanding of distributed systems and microservices
+- Experience with databases (PostgreSQL, Redis, or similar)
+- Familiarity with LLM APIs (OpenAI, Anthropic) and prompt engineering
+
+Nice to Have:
+- Experience with real-time systems (WebSocket, WebRTC)
+- Contributions to open-source projects
+- Background in developer tools or AI products
+
+Compensation: $180,000–$230,000 base + equity + benefits
